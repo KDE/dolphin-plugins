@@ -1,0 +1,1211 @@
+# Latvian translation for dolphin-plugins.
+# This file is distributed under the same license as the dolphin-plugins package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: dolphin-plugins\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-30 12:11+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: backoutdialog.cpp:29
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Backout"
+msgstr "<application>Hg</application> izmaiņu kopas atsaukšana"
+
+#: backoutdialog.cpp:31
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Backout"
+msgstr "Atsaukt izmaiņu kopu"
+
+#: backoutdialog.cpp:53
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Merge with old dirstate parent after backout"
+msgstr "Pēc atsaukšanas sapludināt ar veco dirstate vecāku"
+
+#: backoutdialog.cpp:54 backoutdialog.cpp:55 bundledialog.cpp:51
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Select Changeset"
+msgstr "Atlasīt izmaiņu kopu"
+
+#: backoutdialog.cpp:58
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Revision to Backout: "
+msgstr "Atsaucamā revīzija: "
+
+#: backoutdialog.cpp:62
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Parent Revision (optional): "
+msgstr "Vecāka revīzija (neobligāti): "
+
+#: backoutdialog.cpp:128 bundledialog.cpp:178
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Select Changeset"
+msgstr "Atlasīt izmaiņu kopu"
+
+#: backoutdialog.cpp:129 bundledialog.cpp:179
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Select"
+msgstr "Atlasīt"
+
+#: branchdialog.cpp:23
+#, kde-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Branch"
+msgstr "<application>Hg</application> atzars"
+
+#: branchdialog.cpp:36
+#, kde-format
+msgid "Create New Branch"
+msgstr "Izveidot jaunu atzaru"
+
+#: branchdialog.cpp:37
+#, kde-format
+msgid "Switch Branch"
+msgstr "Pārslēgt atzaru"
+
+#: branchdialog.cpp:65
+#, kde-format
+msgid "<b>Current Branch: </b>"
+msgstr "<b>Pašreizējais atzars: </b>"
+
+#: branchdialog.cpp:99 branchdialog.cpp:113 tagdialog.cpp:92 tagdialog.cpp:107
+#: tagdialog.cpp:121
+#, kde-format
+msgid "Some error occurred"
+msgstr "Radās kļūda"
+
+#: bundledialog.cpp:29
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Bundle"
+msgstr "<application>Hg</application> sasaiņošana"
+
+#: bundledialog.cpp:30
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Bundle"
+msgstr "Sasaiņot"
+
+#: bundledialog.cpp:52
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Base Revision (optional): "
+msgstr "Bāzes revīzija (neobligāti): "
+
+#: bundledialog.cpp:53
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Bundle all changesets in repository."
+msgstr "Sasaiņot visas repozitorija izmaiņu kopas."
+
+#: bundledialog.cpp:68 exportdialog.cpp:52 importdialog.cpp:56
+#: pulldialog.cpp:36 pushdialog.cpp:36
+#, kde-format, kde-kuit-format
+msgctxt "@label:group"
+msgid "Options"
+msgstr "Opcijas"
+
+#: bundledialog.cpp:70
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Run even when the destination is unrelated (force)"
+msgstr "Izpildīt arī tad, ja mērķis nav saistīts (piespiedu kārtā)"
+
+#: bundledialog.cpp:72 pulldialog.cpp:34 pushdialog.cpp:34
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Do not verify server certificate"
+msgstr "Nepārbaudīt servera sertifikātu"
+
+#: clonedialog.cpp:31
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Clone"
+msgstr "<application>Hg</application> klonēšana"
+
+#: clonedialog.cpp:32
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Klonēt"
+
+#: clonedialog.cpp:39
+#, kde-format
+msgid "URLs"
+msgstr "URL"
+
+#: clonedialog.cpp:41
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Source"
+msgstr "Avots"
+
+#: clonedialog.cpp:42
+#, kde-kuit-format
+msgctxt "@lobel"
+msgid "Destination"
+msgstr "Mērķis"
+
+#: clonedialog.cpp:43 clonedialog.cpp:44
+#, kde-kuit-format
+msgctxt "@button"
+msgid "Browse"
+msgstr "Pārlūkot"
+
+#: clonedialog.cpp:56
+#, kde-format
+msgctxt "@label"
+msgid "Options"
+msgstr "Opcijas"
+
+#: clonedialog.cpp:59
+#, kde-format
+msgid "Do not update the new working directory."
+msgstr "Neatjaunināt jauno darba mapi."
+
+#: clonedialog.cpp:60
+#, kde-format
+msgid "Use pull protocol to copy metadata."
+msgstr "Metadatu kopēšanai izmantot saņemšanas (pull) protokolu."
+
+#: clonedialog.cpp:61
+#, kde-format
+msgid "Use uncompressed transfer."
+msgstr "Izmantot nesaspiestu pārsūtīšanu."
+
+#: clonedialog.cpp:62
+#, kde-format
+msgid "Do not verify server certificate (ignoring web.cacerts config)."
+msgstr "Nepārbaudīt servera sertifikātu (ignorējot web.cacerts konfigurāciju)."
+
+#: clonedialog.cpp:147
+#, kde-format
+msgid "Terminating cloning!"
+msgstr "Pārtrauc klonēšanu!"
+
+#: clonedialog.cpp:172
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: clonedialog.cpp:175
+#, kde-kuit-format
+msgctxt "@message:error"
+msgid "Error Cloning Repository!"
+msgstr "Kļūda, klonējot repozitoriju!"
+
+#: commitdialog.cpp:31
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Commit"
+msgstr "<application>Hg</application> iesniegšana"
+
+#: commitdialog.cpp:33
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Commit"
+msgstr "Iesniegt"
+
+#: commitdialog.cpp:40
+#, kde-format
+msgid ""
+"The KTextEditor component could not be found;\n"
+"please check your KDE Frameworks installation."
+msgstr ""
+"Neizdevās atrast KTextEditor komponentu;\n"
+"lūdzu, pārbaudiet KDE Frameworks instalāciju."
+
+#: commitdialog.cpp:52
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Commit to current branch"
+msgstr "Iesniegt pašreizējā atzarā"
+
+#: commitdialog.cpp:56
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Create new branch"
+msgstr "Izveidot jaunu atzaru"
+
+#: commitdialog.cpp:60
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Close current branch"
+msgstr "Aizvērt pašreizējo atzaru"
+
+#: commitdialog.cpp:80
+#, kde-format
+msgid "Copy Message"
+msgstr "Kopēt ziņojumu"
+
+#: commitdialog.cpp:81 updatedialog.cpp:32
+#, kde-format
+msgid "Branch"
+msgstr "Atzars"
+
+#: commitdialog.cpp:101
+#, kde-kuit-format
+msgctxt "@title:group"
+msgid "Commit Message"
+msgstr "Iesnieguma ziņojums"
+
+#: commitdialog.cpp:108
+#, kde-kuit-format
+msgctxt "@title:group"
+msgid "Diff/Content"
+msgstr "Atšķirības/saturs"
+
+#: commitdialog.cpp:204
+#, kde-format
+msgid "Could not create branch! Aborting commit!"
+msgstr "Neizdevās izveidot atzaru! Iesniegšana tiek pārtraukta!"
+
+#: commitdialog.cpp:212
+#, kde-format
+msgid "Commit unsuccessful!"
+msgstr "Iesniegšana neizdevās!"
+
+#: commitdialog.cpp:215
+#, kde-format
+msgid "No files for commit!"
+msgstr "Nav datņu, ko iesniegt!"
+
+#: commitdialog.cpp:241
+#, kde-format
+msgid "Branch: Current Branch"
+msgstr "Atzars: pašreizējais atzars"
+
+#: commitdialog.cpp:247
+#, kde-format
+msgid "Branch: "
+msgstr "Atzars: "
+
+#: commitdialog.cpp:257
+#, kde-format
+msgid "Branch: Close Current"
+msgstr "Atzars: aizvērt pašreizējo"
+
+#: commitdialog.cpp:269
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Commit: New Branch"
+msgstr "<application>Hg</application> iesniegšana: jauns atzars"
+
+#: commitdialog.cpp:277
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Enter new branch name"
+msgstr "Ievadiet jaunā atzara nosaukumu"
+
+#: commitdialog.cpp:297
+#, kde-kuit-format
+msgctxt "@label"
+msgid "<b>Branch already exists!</b>"
+msgstr "<b>Atzars jau pastāv!</b>"
+
+#: commitdialog.cpp:303
+#, kde-kuit-format
+msgctxt "@label"
+msgid "<b>Enter some text!</b>"
+msgstr "<b>Ievadiet tekstu!</b>"
+
+#: commitinfowidget.cpp:37
+#, kde-format
+msgid ""
+"A KDE text-editor component could not be found;\n"
+"please check your KDE installation."
+msgstr ""
+"Neizdevās atrast KDE teksta redaktora komponentu;\n"
+"lūdzu, pārbaudiet KDE instalāciju."
+
+#: configdialog.cpp:27
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Repository Configuration"
+msgstr "<application>Hg</application> repozitorija konfigurācija"
+
+#: configdialog.cpp:29
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Global Configuration"
+msgstr "<application>Hg</application> globālā konfigurācija"
+
+#: configdialog.cpp:42
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "General Settings"
+msgstr "Vispārīgie iestatījumi"
+
+#: configdialog.cpp:46
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "Repository Paths"
+msgstr "Repozitorija ceļi"
+
+#: configdialog.cpp:49
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "Ignored Files"
+msgstr "Ignorētās datnes"
+
+#: configdialog.cpp:52
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "Plugin Settings"
+msgstr "Spraudņa iestatījumi"
+
+#: createdialog.cpp:22
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Initialize Repository"
+msgstr "<application>Hg</application> repozitorija inicializēšana"
+
+#: createdialog.cpp:23
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Initialize Repository"
+msgstr "Inicializēt repozitoriju"
+
+#: createdialog.cpp:56
+#, kde-kuit-format
+msgctxt "error message"
+msgid "Error creating repository!"
+msgstr "Kļūda, veidojot repozitoriju!"
+
+#: exportdialog.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Export"
+msgstr "<application>Hg</application> eksportēšana"
+
+#: exportdialog.cpp:27
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Export"
+msgstr "Eksportēt"
+
+#: exportdialog.cpp:53
+#, kde-format
+msgctxt "@label"
+msgid "Treat all files as text"
+msgstr "Visas datnes uzskatīt par tekstu"
+
+#: exportdialog.cpp:54
+#, kde-format
+msgctxt "@label"
+msgid "Use Git extended diff format"
+msgstr "Izmantot Git paplašināto diff formātu"
+
+#: exportdialog.cpp:55
+#, kde-format
+msgctxt "@label"
+msgid "Omit dates from diff headers"
+msgstr "Izlaist datumus diff galvenēs"
+
+#: exportdialog.cpp:124
+#, kde-format
+msgctxt "@message:error"
+msgid "Please select at least one changeset to be exported!"
+msgstr "Lūdzu, atlasiet vismaz vienu eksportējamo izmaiņu kopu!"
+
+#: fileviewhgplugin.cpp:90
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Add"
+msgstr "Pievienot (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:95
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Remove"
+msgstr "Izņemt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:100
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Rename"
+msgstr "Pārdēvēt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:105
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Commit"
+msgstr "Iesniegt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:110
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Tag"
+msgstr "Birka (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:115
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Branch"
+msgstr "Atzars (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:120
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Clone"
+msgstr "Klonēt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:125
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Init"
+msgstr "Inicializēt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:130
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Update"
+msgstr "Atjaunināt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:135
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Global Config"
+msgstr "Globālā konfigurācija (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:140
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Repository Config"
+msgstr "Repozitorija konfigurācija (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:145
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Push"
+msgstr "Nosūtīt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:150
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Pull"
+msgstr "Saņemt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:155
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Revert"
+msgstr "Atsaukt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:160
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Revert All"
+msgstr "Atsaukt visu (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:165
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Rollback"
+msgstr "Atritināt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:170
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Merge"
+msgstr "Sapludināt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:175
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Bundle"
+msgstr "Sasaiņot (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:180
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Export"
+msgstr "Eksportēt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:185
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Import"
+msgstr "Importēt (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:190
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Unbundle"
+msgstr "Atsaiņot (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:195
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Serve"
+msgstr "Palaist serveri (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:200
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Backout"
+msgstr "Atsaukt izmaiņu kopu (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:205
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Hg</application> Diff"
+msgstr "Atšķirības (<application>Hg</application>)"
+
+#: fileviewhgplugin.cpp:227
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "<application>Mercurial</application>"
+msgstr "<application>Mercurial</application>"
+
+#: fileviewhgplugin.cpp:424
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Adding files to <application>Hg</application> repository..."
+msgstr "Pievieno datnes <application>Hg</application> repozitorijam..."
+
+#: fileviewhgplugin.cpp:425
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Adding files to <application>Hg</application> repository failed."
+msgstr ""
+"Neizdevās pievienot datnes <application>Hg</application> repozitorijam."
+
+#: fileviewhgplugin.cpp:426
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Added files to <application>Hg</application> repository."
+msgstr "Datnes pievienotas <application>Hg</application> repozitorijam."
+
+#: fileviewhgplugin.cpp:439
+#, kde-kuit-format
+msgctxt "@message:yesorno"
+msgid "Would you like to remove selected files from the repository?"
+msgstr "Vai vēlaties izņemt atlasītās datnes no repozitorija?"
+
+#: fileviewhgplugin.cpp:441
+#, kde-format
+msgid "Remove Files"
+msgstr "Izņemt datnes"
+
+#: fileviewhgplugin.cpp:448
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Removing files from <application>Hg</application> repository..."
+msgstr "Izņem datnes no <application>Hg</application> repozitorija..."
+
+#: fileviewhgplugin.cpp:449
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Removing files from <application>Hg</application> repository failed."
+msgstr "Neizdevās izņemt datnes no <application>Hg</application> repozitorija."
+
+#: fileviewhgplugin.cpp:450
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Removed files from <application>Hg</application> repository."
+msgstr "Datnes izņemtas no <application>Hg</application> repozitorija."
+
+#: fileviewhgplugin.cpp:460
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Renaming of file in <application>Hg</application> repository failed."
+msgstr "Neizdevās pārdēvēt datni <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:461
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Renamed file in <application>Hg</application> repository successfully."
+msgstr "Datne <application>Hg</application> repozitorijā veiksmīgi pārdēvēta."
+
+#: fileviewhgplugin.cpp:462
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Renaming file in <application>Hg</application> repository."
+msgstr "Pārdēvē datni <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:472
+#, kde-kuit-format
+msgctxt "@message"
+msgid "No changes for commit!"
+msgstr "Nav izmaiņu, ko iesniegt!"
+
+#: fileviewhgplugin.cpp:476
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Commit to <application>Hg</application> repository failed."
+msgstr "Neizdevās iesniegt <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:477
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Committed to <application>Hg</application> repository."
+msgstr "Iesniegts <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:478
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Commit <application>Hg</application> repository."
+msgstr "Iesniedz <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:488
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Tag operation in <application>Hg</application> repository failed."
+msgstr "Birkas darbība <application>Hg</application> repozitorijā neizdevās."
+
+#: fileviewhgplugin.cpp:489
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Tagging operation in <application>Hg</application> repository is successful."
+msgstr "Birkas darbība <application>Hg</application> repozitorijā izdevās."
+
+#: fileviewhgplugin.cpp:490
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Tagging operation in <application>Hg</application> repository."
+msgstr "Veic birkas darbību <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:498
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Update of <application>Hg</application> working directory failed."
+msgstr "Neizdevās atjaunināt <application>Hg</application> darba mapi."
+
+#: fileviewhgplugin.cpp:499
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Update of <application>Hg</application> working directory is successful."
+msgstr "<application>Hg</application> darba mape veiksmīgi atjaunināta."
+
+#: fileviewhgplugin.cpp:500
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Updating <application>Hg</application> working directory."
+msgstr "Atjaunina <application>Hg</application> darba mapi."
+
+#: fileviewhgplugin.cpp:508
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Branch operation on <application>Hg</application> repository failed."
+msgstr "Atzara darbība <application>Hg</application> repozitorijā neizdevās."
+
+#: fileviewhgplugin.cpp:509
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Branch operation on <application>Hg</application> repository completed "
+"successfully."
+msgstr ""
+"Atzara darbība <application>Hg</application> repozitorijā veiksmīgi pabeigta."
+
+#: fileviewhgplugin.cpp:510
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Branch operation on <application>Hg</application> repository."
+msgstr "Veic atzara darbību <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:607
+#, kde-kuit-format
+msgctxt "@message:yesorno"
+msgid "Would you like to revert changes made to selected files?"
+msgstr "Vai vēlaties atsaukt atlasītajās datnēs veiktās izmaiņas?"
+
+#: fileviewhgplugin.cpp:609 fileviewhgplugin.cpp:610 fileviewhgplugin.cpp:631
+#, kde-format
+msgid "Revert"
+msgstr "Atsaukt"
+
+#: fileviewhgplugin.cpp:616 fileviewhgplugin.cpp:637
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Reverting files in <application>Hg</application> repository..."
+msgstr "Atsauc datņu izmaiņas <application>Hg</application> repozitorijā..."
+
+#: fileviewhgplugin.cpp:617 fileviewhgplugin.cpp:638
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Reverting files in <application>Hg</application> repository failed."
+msgstr ""
+"Neizdevās atsaukt datņu izmaiņas <application>Hg</application> repozitorijā."
+
+#: fileviewhgplugin.cpp:618 fileviewhgplugin.cpp:639
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Reverting files in <application>Hg</application> repository completed "
+"successfully."
+msgstr ""
+"Datņu izmaiņas <application>Hg</application> repozitorijā veiksmīgi "
+"atsauktas."
+
+#: fileviewhgplugin.cpp:628
+#, kde-kuit-format
+msgctxt "@message:yesorno"
+msgid "Would you like to revert all changes made to current working directory?"
+msgstr "Vai vēlaties atsaukt visas pašreizējā darba mapē veiktās izmaiņas?"
+
+#: fileviewhgplugin.cpp:630
+#, kde-format
+msgid "Revert All"
+msgstr "Atsaukt visu"
+
+#: fileviewhgplugin.cpp:647
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Generating diff for <application>Hg</application> repository..."
+msgstr "Veido <application>Hg</application> repozitorija atšķirības..."
+
+#: fileviewhgplugin.cpp:648
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Could not get <application>Hg</application> repository diff."
+msgstr "Neizdevās iegūt <application>Hg</application> repozitorija atšķirības."
+
+#: fileviewhgplugin.cpp:649
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Generated <application>Hg</application> diff successfully."
+msgstr "<application>Hg</application> atšķirības veiksmīgi izveidotas."
+
+#: fileviewhgplugin.cpp:678
+#, kde-kuit-format
+msgctxt "@message:error"
+msgid "abort: Uncommitted changes in working directory!"
+msgstr "pārtraukts: darba mapē ir neiesniegtas izmaiņas!"
+
+#: fileviewhgplugin.cpp:693
+#, kde-kuit-format
+msgctxt "@info:message"
+msgid "No rollback information available!"
+msgstr "Nav pieejama atritināšanas informācija!"
+
+#: fileviewhgplugin.cpp:704
+#, kde-kuit-format
+msgctxt "@message:yesorno"
+msgid "Would you like to rollback last transaction?"
+msgstr "Vai vēlaties atritināt pēdējo transakciju?"
+
+#: fileviewhgplugin.cpp:706 fileviewhgplugin.cpp:707
+#, kde-format
+msgid "Rollback"
+msgstr "Atritināt"
+
+#: fileviewhgplugin.cpp:713
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Executing Rollback <application>Hg</application> repository..."
+msgstr "Atritina <application>Hg</application> repozitoriju..."
+
+#: fileviewhgplugin.cpp:714
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Rollback of <application>Hg</application> repository failed."
+msgstr "Neizdevās atritināt <application>Hg</application> repozitoriju."
+
+#: fileviewhgplugin.cpp:715
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Rollback of <application>Hg</application> repository completed successfully."
+msgstr "<application>Hg</application> repozitorijs veiksmīgi atritināts."
+
+#. i18n: ectx: label, entry (commitDialogHeight), group (CommitDialogSettings)
+#. i18n: ectx: label, entry (configDialogHeight), group (ConfigDialogSettings)
+#. i18n: ectx: label, entry (cloneDialogHeight), group (CloneDialogSettings)
+#. i18n: ectx: label, entry (pushDialogBigHeight), group (PushDialogSettings)
+#. i18n: ectx: label, entry (pullDialogBigHeight), group (PullDialogSettings)
+#. i18n: ectx: label, entry (mergeDialogHeight), group (MergeDialogSettings)
+#. i18n: ectx: label, entry (bundleDialogHeight), group (BundleDialogSettings)
+#. i18n: ectx: label, entry (exportDialogHeight), group (ExportDialogSettings)
+#. i18n: ectx: label, entry (importDialogHeight), group (ImportDialogSettings)
+#. i18n: ectx: label, entry (serveDialogHeight), group (ServeDialogSettings)
+#. i18n: ectx: label, entry (backoutDialogHeight), group (BackoutDialogSettings)
+#: fileviewhgpluginsettings.kcfg:7 fileviewhgpluginsettings.kcfg:27
+#: fileviewhgpluginsettings.kcfg:39 fileviewhgpluginsettings.kcfg:49
+#: fileviewhgpluginsettings.kcfg:59 fileviewhgpluginsettings.kcfg:69
+#: fileviewhgpluginsettings.kcfg:79 fileviewhgpluginsettings.kcfg:89
+#: fileviewhgpluginsettings.kcfg:99 fileviewhgpluginsettings.kcfg:109
+#: fileviewhgpluginsettings.kcfg:119
+#, kde-format
+msgid "Dialog height"
+msgstr "Dialoglodziņa augstums"
+
+#. i18n: ectx: label, entry (commitDialogWidth), group (CommitDialogSettings)
+#. i18n: ectx: label, entry (configDialogWidth), group (ConfigDialogSettings)
+#. i18n: ectx: label, entry (cloneDialogWidth), group (CloneDialogSettings)
+#. i18n: ectx: label, entry (pushDialogBigWidth), group (PushDialogSettings)
+#. i18n: ectx: label, entry (pullDialogBigWidth), group (PullDialogSettings)
+#. i18n: ectx: label, entry (mergeDialogWidth), group (MergeDialogSettings)
+#. i18n: ectx: label, entry (bundleDialogWidth), group (BundleDialogSettings)
+#. i18n: ectx: label, entry (exportDialogWidth), group (ExportDialogSettings)
+#. i18n: ectx: label, entry (importDialogWidth), group (ImportDialogSettings)
+#. i18n: ectx: label, entry (serveDialogWidth), group (ServeDialogSettings)
+#. i18n: ectx: label, entry (backoutDialogWidth), group (BackoutDialogSettings)
+#: fileviewhgpluginsettings.kcfg:12 fileviewhgpluginsettings.kcfg:32
+#: fileviewhgpluginsettings.kcfg:43 fileviewhgpluginsettings.kcfg:53
+#: fileviewhgpluginsettings.kcfg:63 fileviewhgpluginsettings.kcfg:73
+#: fileviewhgpluginsettings.kcfg:83 fileviewhgpluginsettings.kcfg:93
+#: fileviewhgpluginsettings.kcfg:103 fileviewhgpluginsettings.kcfg:113
+#: fileviewhgpluginsettings.kcfg:123
+#, kde-format
+msgid "Dialog width"
+msgstr "Dialoglodziņa platums"
+
+#. i18n: ectx: label, entry (verticalSplitterSizes), group (CommitDialogSettings)
+#: fileviewhgpluginsettings.kcfg:17
+#, kde-format
+msgid "Divides file list and editors with commit details"
+msgstr "Atdala datņu sarakstu no redaktoriem ar iesnieguma informāciju"
+
+#. i18n: ectx: label, entry (horizontalSplitterSizes), group (CommitDialogSettings)
+#: fileviewhgpluginsettings.kcfg:21
+#, kde-format
+msgid "Divides commit editor and diff editor"
+msgstr "Atdala iesnieguma redaktoru no atšķirību redaktora"
+
+#: importdialog.cpp:28
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Import"
+msgstr "<application>Hg</application> importēšana"
+
+#: importdialog.cpp:29
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Importēt"
+
+#: importdialog.cpp:57
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Do not commit, just update the working directory"
+msgstr "Neiesniegt, tikai atjaunināt darba mapi"
+
+#: importdialog.cpp:58
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Skip test for outstanding uncommitted changes"
+msgstr "Izlaist neiesniegto izmaiņu pārbaudi"
+
+#: importdialog.cpp:59
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Apply patch to the nodes from which it was generated"
+msgstr "Lietot ielāpu mezgliem, no kuriem tas tika izveidots"
+
+#: importdialog.cpp:60
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Apply patch without touching working directory"
+msgstr "Lietot ielāpu, neskarot darba mapi"
+
+#: importdialog.cpp:71
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Add Patches"
+msgstr "Pievienot ielāpus"
+
+#: importdialog.cpp:72
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Remove Patches"
+msgstr "Izņemt ielāpus"
+
+#: mergedialog.cpp:25
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Merge"
+msgstr "<application>Hg</application> sapludināšana"
+
+#: mergedialog.cpp:26
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Merge"
+msgstr "Sapludināt"
+
+#: mergedialog.cpp:103
+#, kde-kuit-format
+msgctxt "@message"
+msgid "No head selected for merge!"
+msgstr "Sapludināšanai nav atlasīta neviena galotne (head)!"
+
+#: pathselector.cpp:57
+#, kde-kuit-format
+msgctxt "@label:combobox"
+msgid "edit"
+msgstr "rediģēt"
+
+#: pulldialog.cpp:27
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Pull Repository"
+msgstr "<application>Hg</application> izmaiņu saņemšana"
+
+#: pulldialog.cpp:33
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Update to new branch head if changesets were pulled"
+msgstr "Ja ir saņemtas izmaiņu kopas, atjaunināt uz jaunā atzara galotni"
+
+#: pulldialog.cpp:35
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Force Pull"
+msgstr "Saņemt piespiedu kārtā"
+
+#: pulldialog.cpp:45
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "Incoming Changes"
+msgstr "Ienākošās izmaiņas"
+
+#: pulldialog.cpp:138
+#, kde-kuit-format
+msgctxt "@message:info"
+msgid "No incoming changes!"
+msgstr "Nav ienākošo izmaiņu!"
+
+#: pushdialog.cpp:27
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Push Repository"
+msgstr "<application>Hg</application> izmaiņu nosūtīšana"
+
+#: pushdialog.cpp:33
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Allow pushing a new branch"
+msgstr "Atļaut nosūtīt jaunu atzaru"
+
+#: pushdialog.cpp:35
+#, kde-kuit-format
+msgctxt "@label:checkbox"
+msgid "Force Push"
+msgstr "Nosūtīt piespiedu kārtā"
+
+#: pushdialog.cpp:45
+#, kde-kuit-format
+msgctxt "@label:group"
+msgid "Outgoing Changes"
+msgstr "Izejošās izmaiņas"
+
+#: pushdialog.cpp:159
+#, kde-kuit-format
+msgctxt "@message:info"
+msgid "No outgoing changes!"
+msgstr "Nav izejošo izmaiņu!"
+
+#: renamedialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Rename"
+msgstr "<application>Hg</application> pārdēvēšana"
+
+#: renamedialog.cpp:26
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Rename"
+msgstr "Pārdēvēt"
+
+#: renamedialog.cpp:31
+#, kde-kuit-format
+msgctxt "@label:label to source file"
+msgid "Source "
+msgstr "Avots "
+
+#: renamedialog.cpp:36
+#, kde-kuit-format
+msgctxt "@label:rename"
+msgid "Rename to "
+msgstr "Pārdēvēt par "
+
+#: servedialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Serve"
+msgstr "<application>Hg</application> serveris"
+
+#: servedialog.cpp:56
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Start Server"
+msgstr "Palaist serveri"
+
+#: servedialog.cpp:57
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Stop Server"
+msgstr "Apturēt serveri"
+
+#: servedialog.cpp:58
+#, kde-kuit-format
+msgctxt "@label:button"
+msgid "Open in browser"
+msgstr "Atvērt pārlūkā"
+
+#: servedialog.cpp:74
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Port"
+msgstr "Ports"
+
+#: servewrapper.cpp:62
+#, kde-format
+msgid "## Starting Server ##"
+msgstr "## Palaiž serveri ##"
+
+#: servewrapper.h:144
+#, kde-format
+msgid "## Server Stopped! ##\n"
+msgstr "## Serveris apturēts! ##\n"
+
+#: statuslist.cpp:29
+#, kde-format
+msgid "Filename"
+msgstr "Datnes nosaukums"
+
+#: statuslist.cpp:39
+#, kde-format
+msgctxt "@title:group"
+msgid "File Status"
+msgstr "Datnes statuss"
+
+#: syncdialogbase.cpp:73
+#, kde-format
+msgctxt "@label:button"
+msgid "Show Incoming Changes"
+msgstr "Rādīt ienākošās izmaiņas"
+
+#: syncdialogbase.cpp:75
+#, kde-format
+msgctxt "@label:button"
+msgid "Show Outgoing Changes"
+msgstr "Rādīt izejošās izmaiņas"
+
+#: syncdialogbase.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Pull"
+msgstr "Saņemt"
+
+#: syncdialogbase.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Push"
+msgstr "Nosūtīt"
+
+#: syncdialogbase.cpp:146
+#, kde-format
+msgctxt "@message"
+msgid "No changes found!"
+msgstr "Izmaiņas nav atrastas!"
+
+#: syncdialogbase.cpp:197 syncdialogbase.cpp:263 syncdialogbase.cpp:270
+#, kde-format
+msgid "Error!"
+msgstr "Kļūda!"
+
+#: syncdialogbase.cpp:302
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Options"
+msgstr "Opcijas"
+
+#: tagdialog.cpp:19
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Tag"
+msgstr "<application>Hg</application> birka"
+
+#: tagdialog.cpp:29
+#, kde-format
+msgid "Create New Tag"
+msgstr "Izveidot jaunu birku"
+
+#: tagdialog.cpp:30
+#, kde-format
+msgid "Remove Tag"
+msgstr "Noņemt birku"
+
+#: tagdialog.cpp:31
+#, kde-format
+msgid "Switch Tag"
+msgstr "Pārslēgt birku"
+
+#: tagdialog.cpp:118
+#, kde-format
+msgid "Created tag successfully!"
+msgstr "Birka veiksmīgi izveidota!"
+
+#: updatedialog.cpp:23
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Hg</application> Update"
+msgstr "<application>Hg</application> atjaunināšana"
+
+#: updatedialog.cpp:25
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Update"
+msgstr "Atjaunināt"
+
+#: updatedialog.cpp:28
+#, kde-format
+msgid "New working directory"
+msgstr "Jaunā darba mape"
+
+#: updatedialog.cpp:33
+#, kde-format
+msgid "Tag"
+msgstr "Birka"
+
+#: updatedialog.cpp:34
+#, kde-format
+msgid "Changeset/Revision"
+msgstr "Izmaiņu kopa/revīzija"
+
+#: updatedialog.cpp:39
+#, kde-format
+msgid "Current Parent"
+msgstr "Pašreizējais vecāks"
+
+#: updatedialog.cpp:45
+#, kde-format
+msgid "Options"
+msgstr "Opcijas"
+
+#: updatedialog.cpp:47
+#, kde-format
+msgid "Discard uncommitted changes"
+msgstr "Atmest neiesniegtās izmaiņas"
+
+#: updatedialog.cpp:120
+#, kde-format
+msgid ""
+"Some error occurred! \n"
+"Maybe there are uncommitted changes."
+msgstr ""
+"Radās kļūda! \n"
+"Iespējams, ir neiesniegtas izmaiņas."

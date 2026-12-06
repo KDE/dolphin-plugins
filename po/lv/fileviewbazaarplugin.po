@@ -1,0 +1,210 @@
+# Latvian translation for dolphin-plugins.
+# This file is distributed under the same license as the dolphin-plugins package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: dolphin-plugins\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-30 12:13+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: fileviewbazaarplugin.cpp:48
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Update"
+msgstr "Atjaunināt (Bazaar)"
+
+#: fileviewbazaarplugin.cpp:53
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Pull"
+msgstr "Saņemt (Bazaar)"
+
+#: fileviewbazaarplugin.cpp:58
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Push"
+msgstr "Nosūtīt (Bazaar)"
+
+#: fileviewbazaarplugin.cpp:63
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Show Local Bazaar Changes"
+msgstr "Rādīt lokālās Bazaar izmaiņas"
+
+#: fileviewbazaarplugin.cpp:68
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Commit..."
+msgstr "Iesniegt (Bazaar)..."
+
+#: fileviewbazaarplugin.cpp:73
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Add..."
+msgstr "Pievienot (Bazaar)..."
+
+#: fileviewbazaarplugin.cpp:78
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Delete"
+msgstr "Dzēst (Bazaar)"
+
+#: fileviewbazaarplugin.cpp:83
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Log"
+msgstr "Žurnāls (Bazaar)"
+
+#: fileviewbazaarplugin.cpp:359
+#, kde-format
+msgctxt "@info:status"
+msgid "Updating Bazaar repository..."
+msgstr "Atjaunina Bazaar repozitoriju..."
+
+#: fileviewbazaarplugin.cpp:360
+#, kde-format
+msgctxt "@info:status"
+msgid "Update of Bazaar repository failed."
+msgstr "Neizdevās atjaunināt Bazaar repozitoriju."
+
+#: fileviewbazaarplugin.cpp:361
+#, kde-format
+msgctxt "@info:status"
+msgid "Updated Bazaar repository."
+msgstr "Bazaar repozitorijs atjaunināts."
+
+#: fileviewbazaarplugin.cpp:370
+#, kde-format
+msgctxt "@info:status"
+msgid "Pulling Bazaar repository..."
+msgstr "Saņem Bazaar repozitorija izmaiņas..."
+
+#: fileviewbazaarplugin.cpp:371
+#, kde-format
+msgctxt "@info:status"
+msgid "Pull of Bazaar repository failed."
+msgstr "Neizdevās saņemt Bazaar repozitorija izmaiņas."
+
+#: fileviewbazaarplugin.cpp:372
+#, kde-format
+msgctxt "@info:status"
+msgid "Pulled Bazaar repository."
+msgstr "Bazaar repozitorija izmaiņas saņemtas."
+
+#: fileviewbazaarplugin.cpp:381
+#, kde-format
+msgctxt "@info:status"
+msgid "Pushing Bazaar repository..."
+msgstr "Nosūta Bazaar repozitorija izmaiņas..."
+
+#: fileviewbazaarplugin.cpp:382
+#, kde-format
+msgctxt "@info:status"
+msgid "Push of Bazaar repository failed."
+msgstr "Neizdevās nosūtīt Bazaar repozitorija izmaiņas."
+
+#: fileviewbazaarplugin.cpp:383
+#, kde-format
+msgctxt "@info:status"
+msgid "Pushed Bazaar repository."
+msgstr "Bazaar repozitorija izmaiņas nosūtītas."
+
+#: fileviewbazaarplugin.cpp:390
+#, kde-format
+msgctxt "@info:status"
+msgid "Reviewing Changes..."
+msgstr "Pārskata izmaiņas..."
+
+#: fileviewbazaarplugin.cpp:391
+#, kde-format
+msgctxt "@info:status"
+msgid "Review Changes failed."
+msgstr "Neizdevās pārskatīt izmaiņas."
+
+#: fileviewbazaarplugin.cpp:392
+#, kde-format
+msgctxt "@info:status"
+msgid "Reviewed Changes."
+msgstr "Izmaiņas pārskatītas."
+
+#: fileviewbazaarplugin.cpp:399
+#, kde-format
+msgctxt "@info:status"
+msgid "Committing Bazaar changes..."
+msgstr "Iesniedz Bazaar izmaiņas..."
+
+#: fileviewbazaarplugin.cpp:400
+#, kde-format
+msgctxt "@info:status"
+msgid "Commit of Bazaar changes failed."
+msgstr "Neizdevās iesniegt Bazaar izmaiņas."
+
+#: fileviewbazaarplugin.cpp:401
+#, kde-format
+msgctxt "@info:status"
+msgid "Committed Bazaar changes."
+msgstr "Bazaar izmaiņas iesniegtas."
+
+#: fileviewbazaarplugin.cpp:408
+#, kde-format
+msgctxt "@info:status"
+msgid "Adding files to Bazaar repository..."
+msgstr "Pievieno datnes Bazaar repozitorijam..."
+
+#: fileviewbazaarplugin.cpp:409
+#, kde-format
+msgctxt "@info:status"
+msgid "Adding of files to Bazaar repository failed."
+msgstr "Neizdevās pievienot datnes Bazaar repozitorijam."
+
+#: fileviewbazaarplugin.cpp:410
+#, kde-format
+msgctxt "@info:status"
+msgid "Added files to Bazaar repository."
+msgstr "Datnes pievienotas Bazaar repozitorijam."
+
+#: fileviewbazaarplugin.cpp:417
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing files from Bazaar repository..."
+msgstr "Izņem datnes no Bazaar repozitorija..."
+
+#: fileviewbazaarplugin.cpp:418
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing of files from Bazaar repository failed."
+msgstr "Neizdevās izņemt datnes no Bazaar repozitorija."
+
+#: fileviewbazaarplugin.cpp:419
+#, kde-format
+msgctxt "@info:status"
+msgid "Removed files from Bazaar repository."
+msgstr "Datnes izņemtas no Bazaar repozitorija."
+
+#: fileviewbazaarplugin.cpp:426
+#, kde-format
+msgctxt "@info:status"
+msgid "Running Bazaar Log..."
+msgstr "Palaiž Bazaar žurnālu..."
+
+#: fileviewbazaarplugin.cpp:427
+#, kde-format
+msgctxt "@info:status"
+msgid "Running Bazaar Log failed."
+msgstr "Neizdevās palaist Bazaar žurnālu."
+
+#: fileviewbazaarplugin.cpp:428
+#, kde-format
+msgctxt "@info:status"
+msgid "Bazaar Log closed."
+msgstr "Bazaar žurnāls aizvērts."

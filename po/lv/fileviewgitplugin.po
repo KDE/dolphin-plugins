@@ -1,0 +1,675 @@
+# Latvian translation for dolphin-plugins.
+# This file is distributed under the same license as the dolphin-plugins package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: dolphin-plugins\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-02 00:57+0000\n"
+"PO-Revision-Date: 2026-11-30 12:13+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: checkoutdialog.cpp:33
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Checkout"
+msgstr "<application>Git</application> izrakstīšana"
+
+#: checkoutdialog.cpp:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Checkout"
+msgstr "Izrakstīt"
+
+#: checkoutdialog.cpp:57
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Branch:"
+msgstr "Atzars:"
+
+#: checkoutdialog.cpp:64
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Tag:"
+msgstr "Birka:"
+
+#: checkoutdialog.cpp:70
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Commit:"
+msgstr "Iesniegums:"
+
+#: checkoutdialog.cpp:81 pushdialog.cpp:80
+#, kde-format
+msgctxt "@title:group"
+msgid "Options"
+msgstr "Opcijas"
+
+#: checkoutdialog.cpp:86
+#, kde-format
+msgctxt "@option:check"
+msgid "Create New Branch: "
+msgstr "Izveidot jaunu atzaru: "
+
+#: checkoutdialog.cpp:87
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Create a new branch based on a selected branch or tag."
+msgstr "Izveidot jaunu atzaru, balstoties uz atlasīto atzaru vai birku."
+
+#: checkoutdialog.cpp:102
+#, kde-format
+msgctxt "@option:check"
+msgid "Force"
+msgstr "Piespiedu kārtā"
+
+#: checkoutdialog.cpp:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Discard local changes."
+msgstr "Atmest lokālās izmaiņas."
+
+#: checkoutdialog.cpp:135
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "There are no tags in this repository."
+msgstr "Šajā repozitorijā nav birku."
+
+#: checkoutdialog.cpp:205
+#, kde-format
+msgctxt "@title:group"
+msgid "Branch Base"
+msgstr "Atzara bāze"
+
+#: checkoutdialog.cpp:205
+#, kde-format
+msgctxt "@title:group"
+msgid "Checkout"
+msgstr "Izrakstīšana"
+
+#: checkoutdialog.cpp:227
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a valid name for the new branch first."
+msgstr "Vispirms jāievada derīgs jaunā atzara nosaukums."
+
+#: checkoutdialog.cpp:234
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A branch with the name '%1' already exists."
+msgstr "Atzars ar nosaukumu „%1“ jau pastāv."
+
+#: checkoutdialog.cpp:241
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Branch names may not contain any whitespace."
+msgstr "Atzaru nosaukumos nedrīkst būt atstarpes."
+
+#: checkoutdialog.cpp:248
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must select a valid branch first."
+msgstr "Vispirms jāatlasa derīgs atzars."
+
+#: checkoutdialog.cpp:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a valid commit Id (Sha signature)."
+msgstr "Jāievada derīgs iesnieguma ID (SHA paraksts)."
+
+#: checkoutdialog.cpp:287
+#, kde-format
+msgctxt ""
+"@item:intext Prepended to the current branch name to get the default name "
+"for a newly created branch"
+msgid "branch"
+msgstr "atzars"
+
+#: clonedialog.cpp:36
+#, kde-format
+msgctxt "a placeholder"
+msgid "a git repository url or path"
+msgstr "git repozitorija URL vai ceļš"
+
+#: clonedialog.cpp:46
+#, kde-format
+msgctxt "@info:tooltip submodules as in git submodules"
+msgid "Recursively clone submodules"
+msgstr "Rekursīvi klonēt apakšmoduļus"
+
+#: clonedialog.cpp:49
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Url:"
+msgstr "URL:"
+
+#: clonedialog.cpp:50
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Mape:"
+
+#: clonedialog.cpp:52
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Branch:"
+msgstr "Atzars:"
+
+#: clonedialog.cpp:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Recursive"
+msgstr "Rekursīvi"
+
+#: clonedialog.cpp:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Klonēt"
+
+#: clonedialog.cpp:76
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a clone directory"
+msgstr "Izvēlieties klonēšanas mapi"
+
+#: clonedialog.cpp:93
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Clone"
+msgstr "<application>Git</application> klonēšana"
+
+#: commitdialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Commit"
+msgstr "<application>Git</application> iesniegšana"
+
+#: commitdialog.cpp:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Commit"
+msgstr "Iesniegt"
+
+#: commitdialog.cpp:44
+#, kde-format
+msgctxt "@title:group"
+msgid "Commit message"
+msgstr "Iesnieguma ziņojums"
+
+#: commitdialog.cpp:61
+#, kde-format
+msgctxt "@option:check"
+msgid "Amend last commit"
+msgstr "Labot pēdējo iesniegumu"
+
+#: commitdialog.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "There is nothing to amend."
+msgstr "Nav ko labot."
+
+#: commitdialog.cpp:72
+#, kde-format
+msgctxt "@action:button Add Signed-Off line to the message widget"
+msgid "Sign off"
+msgstr "Parakstīt"
+
+#: commitdialog.cpp:73
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add Signed-off-by line at the end of the commit message."
+msgstr "Pievienot iesnieguma ziņojuma beigās rindu „Signed-off-by“."
+
+#: commitdialog.cpp:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a commit message first."
+msgstr "Vispirms jāievada iesnieguma ziņojums."
+
+#: fileviewgitplugin.cpp:53
+#, kde-kuit-format
+msgid "<application>Git</application> Revert"
+msgstr "Atsaukt (<application>Git</application>)"
+
+#: fileviewgitplugin.cpp:58
+#, kde-kuit-format
+msgid "<application>Git</application> Add"
+msgstr "Pievienot (<application>Git</application>)"
+
+#: fileviewgitplugin.cpp:63
+#, kde-kuit-format
+msgid "Show Local <application>Git</application> Changes"
+msgstr "Rādīt lokālās <application>Git</application> izmaiņas"
+
+#: fileviewgitplugin.cpp:68
+#, kde-kuit-format
+msgid "<application>Git</application> Restore staged"
+msgstr "Atjaunot sagatavotās (<application>Git</application>)"
+
+#: fileviewgitplugin.cpp:73
+#, kde-kuit-format
+msgid "<application>Git</application> Remove"
+msgstr "Izņemt (<application>Git</application>)"
+
+#: fileviewgitplugin.cpp:78
+#, kde-kuit-format
+msgid "<application>Git</application> Checkout..."
+msgstr "Izrakstīt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:83
+#, kde-kuit-format
+msgid "<application>Git</application> Commit..."
+msgstr "Iesniegt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:88
+#, kde-kuit-format
+msgid "<application>Git</application> Create Tag..."
+msgstr "Izveidot birku (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:92
+#, kde-kuit-format
+msgid "<application>Git</application> Push..."
+msgstr "Nosūtīt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:96
+#, kde-kuit-format
+msgid "<application>Git</application> Pull..."
+msgstr "Saņemt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:100
+#, kde-kuit-format
+msgid "<application>Git</application> Merge..."
+msgstr "Sapludināt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:104
+#, kde-kuit-format
+msgid "<application>Git</application> Clone..."
+msgstr "Klonēt (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:108
+#, kde-kuit-format
+msgid "<application>Git</application> Log..."
+msgstr "Žurnāls (<application>Git</application>)..."
+
+#: fileviewgitplugin.cpp:444
+#, kde-kuit-format
+msgid "Adding files to <application>Git</application> repository..."
+msgstr "Pievieno datnes <application>Git</application> repozitorijam..."
+
+#: fileviewgitplugin.cpp:445
+#, kde-kuit-format
+msgid "Adding files to <application>Git</application> repository failed."
+msgstr ""
+"Neizdevās pievienot datnes <application>Git</application> repozitorijam."
+
+#: fileviewgitplugin.cpp:446
+#, kde-kuit-format
+msgid "Added files to <application>Git</application> repository."
+msgstr "Datnes pievienotas <application>Git</application> repozitorijam."
+
+#: fileviewgitplugin.cpp:457
+#, kde-kuit-format
+msgid "Removing files from <application>Git</application> repository..."
+msgstr "Izņem datnes no <application>Git</application> repozitorija..."
+
+#: fileviewgitplugin.cpp:458
+#, kde-kuit-format
+msgid "Removing files from <application>Git</application> repository failed."
+msgstr ""
+"Neizdevās izņemt datnes no <application>Git</application> repozitorija."
+
+#: fileviewgitplugin.cpp:459
+#, kde-kuit-format
+msgid "Removed files from <application>Git</application> repository."
+msgstr "Datnes izņemtas no <application>Git</application> repozitorija."
+
+#: fileviewgitplugin.cpp:466
+#, kde-kuit-format
+msgid "Reverting files from <application>Git</application> repository..."
+msgstr "Atsauc datņu izmaiņas <application>Git</application> repozitorijā..."
+
+#: fileviewgitplugin.cpp:467
+#, kde-kuit-format
+msgid "Reverting files from <application>Git</application> repository failed."
+msgstr ""
+"Neizdevās atsaukt datņu izmaiņas <application>Git</application> repozitorijā."
+
+#: fileviewgitplugin.cpp:468
+#, kde-kuit-format
+msgid "Reverted files from <application>Git</application> repository."
+msgstr "Datņu izmaiņas <application>Git</application> repozitorijā atsauktas."
+
+#: fileviewgitplugin.cpp:507
+#, kde-kuit-format
+msgid "<application>Git</application> Log failed."
+msgstr "Neizdevās iegūt <application>Git</application> žurnālu."
+
+#: fileviewgitplugin.cpp:528
+#, kde-kuit-format
+msgid "<application>Git</application> Log"
+msgstr "<application>Git</application> žurnāls"
+
+#: fileviewgitplugin.cpp:543
+#, kde-format
+msgctxt "Git commit hash"
+msgid "Commit"
+msgstr "Iesniegums"
+
+#: fileviewgitplugin.cpp:544
+#, kde-format
+msgctxt "Git commit date"
+msgid "Date"
+msgstr "Datums"
+
+#: fileviewgitplugin.cpp:545
+#, kde-format
+msgctxt "Git commit message"
+msgid "Message"
+msgstr "Ziņojums"
+
+#: fileviewgitplugin.cpp:546
+#, kde-format
+msgctxt "Git commit author"
+msgid "Author"
+msgstr "Autors"
+
+#: fileviewgitplugin.cpp:567
+#, kde-kuit-format
+msgid ""
+"Restoring staged files from <application>Git</application> repository..."
+msgstr ""
+"Atjauno sagatavotās datnes no <application>Git</application> repozitorija..."
+
+#: fileviewgitplugin.cpp:568
+#, kde-kuit-format
+msgid ""
+"Restoring staged files from <application>Git</application> repository failed."
+msgstr ""
+"Neizdevās atjaunot sagatavotās datnes no <application>Git</application> "
+"repozitorija."
+
+#: fileviewgitplugin.cpp:569
+#, kde-kuit-format
+msgid "Restoring staged files from <application>Git</application> repository."
+msgstr ""
+"Sagatavotās datnes atjaunotas no <application>Git</application> repozitorija."
+
+#: fileviewgitplugin.cpp:597
+#, kde-kuit-format
+msgid "<application>Git</application> error starting: %1"
+msgstr "<application>Git</application> palaišanas kļūda: %1"
+
+#: fileviewgitplugin.cpp:601
+#, kde-kuit-format
+msgid "<application>Git</application> clone failed: %1"
+msgstr "<application>Git</application> klonēšana neizdevās: %1"
+
+#: fileviewgitplugin.cpp:603
+#, kde-kuit-format
+msgid "<application>Git</application> clone complete."
+msgstr "<application>Git</application> klonēšana pabeigta."
+
+#: fileviewgitplugin.cpp:611
+#, kde-kuit-format
+msgid "<application>Git</application> cloning repository..."
+msgstr "<application>Git</application> klonē repozitoriju..."
+
+#: fileviewgitplugin.cpp:645
+#, kde-kuit-format
+msgid "Switched to branch '%1'"
+msgstr "Pārslēgts uz atzaru „%1“"
+
+#: fileviewgitplugin.cpp:652
+#, kde-kuit-format
+msgid "HEAD is now at %1"
+msgstr "HEAD tagad ir %1"
+
+#: fileviewgitplugin.cpp:657
+#, kde-kuit-format
+msgid "Switched to a new branch '%1'"
+msgstr "Pārslēgts uz jaunu atzaru „%1“"
+
+#: fileviewgitplugin.cpp:669
+#, kde-kuit-format
+msgid ""
+"<application>Git</application> Checkout failed. Maybe your working directory "
+"is dirty."
+msgstr ""
+"<application>Git</application> izrakstīšana neizdevās. Iespējams, darba mapē "
+"ir neiesniegtas izmaiņas."
+
+#: fileviewgitplugin.cpp:737
+#, kde-kuit-format
+msgid "Successfully created tag '%1'"
+msgstr "Birka „%1“ veiksmīgi izveidota"
+
+#: fileviewgitplugin.cpp:742
+#, kde-kuit-format
+msgid ""
+"<application>Git</application> tag creation failed. A tag with the name '%1' "
+"already exists."
+msgstr ""
+"<application>Git</application> birkas izveide neizdevās. Birka ar nosaukumu "
+"„%1“ jau pastāv."
+
+#: fileviewgitplugin.cpp:745
+#, kde-kuit-format
+msgid "<application>Git</application> tag creation failed."
+msgstr "<application>Git</application> birkas izveide neizdevās."
+
+#: fileviewgitplugin.cpp:755
+#, kde-kuit-format
+msgid "Pushing branch %1 to %2:%3 failed."
+msgstr "Neizdevās nosūtīt atzaru %1 uz %2:%3."
+
+#: fileviewgitplugin.cpp:756
+#, kde-kuit-format
+msgid "Pushed branch %1 to %2:%3."
+msgstr "Atzars %1 nosūtīts uz %2:%3."
+
+#: fileviewgitplugin.cpp:757
+#, kde-kuit-format
+msgid "Pushing branch %1 to %2:%3..."
+msgstr "Nosūta atzaru %1 uz %2:%3..."
+
+#: fileviewgitplugin.cpp:778
+#, kde-kuit-format
+msgid "Pulling branch %1 from %2 failed."
+msgstr "Neizdevās saņemt atzaru %1 no %2."
+
+#: fileviewgitplugin.cpp:779
+#, kde-kuit-format
+msgid "Pulled branch %1 from %2 successfully."
+msgstr "Atzars %1 veiksmīgi saņemts no %2."
+
+#: fileviewgitplugin.cpp:780
+#, kde-kuit-format
+msgid "Pulling branch %1 from %2..."
+msgstr "Saņem atzaru %1 no %2..."
+
+#: fileviewgitplugin.cpp:832 fileviewgitplugin.cpp:844
+#, kde-kuit-format
+msgid "Branch is already up-to-date."
+msgstr "Atzars jau ir aktuāls."
+
+#: fileviewgitplugin.cpp:848
+#, kde-kuit-format
+msgid "Merge conflicts occurred. Fix them and commit the result."
+msgstr ""
+"Radās sapludināšanas konflikti. Novērsiet tos un iesniedziet rezultātu."
+
+#. i18n: ectx: label, entry (commitDialogHeight), group (CommitDialogSettings)
+#: fileviewgitpluginsettings.kcfg:7
+#, kde-format
+msgid "Dialog height"
+msgstr "Dialoglodziņa augstums"
+
+#. i18n: ectx: label, entry (commitDialogWidth), group (CommitDialogSettings)
+#: fileviewgitpluginsettings.kcfg:12
+#, kde-format
+msgid "Dialog width"
+msgstr "Dialoglodziņa platums"
+
+#: pulldialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Pull"
+msgstr "<application>Git</application> saņemšana"
+
+#: pulldialog.cpp:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Pull"
+msgstr "Saņemt"
+
+#: pulldialog.cpp:44
+#, kde-format
+msgctxt "@title:group The source to pull from"
+msgid "Source"
+msgstr "Avots"
+
+#: pulldialog.cpp:50 pushdialog.cpp:51
+#, kde-format
+msgctxt "@label:listbox a git remote"
+msgid "Remote:"
+msgstr "Attālais repozitorijs:"
+
+#: pulldialog.cpp:55
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Remote branch:"
+msgstr "Attālais atzars:"
+
+#: pushdialog.cpp:25
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Push"
+msgstr "<application>Git</application> nosūtīšana"
+
+#: pushdialog.cpp:37 pushdialog.cpp:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Push"
+msgstr "Nosūtīt"
+
+#: pushdialog.cpp:47
+#, kde-format
+msgctxt "@title:group The remote host"
+msgid "Destination"
+msgstr "Mērķis"
+
+#: pushdialog.cpp:61
+#, kde-format
+msgctxt "@title:group"
+msgid "Branches"
+msgstr "Atzari"
+
+#: pushdialog.cpp:65
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Local Branch:"
+msgstr "Lokālais atzars:"
+
+#: pushdialog.cpp:72
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Remote Branch:"
+msgstr "Attālais atzars:"
+
+#: pushdialog.cpp:83
+#, kde-format
+msgctxt "@option:check"
+msgid "Force with lease"
+msgstr "Piespiedu kārtā ar pārbaudi (force-with-lease)"
+
+#: pushdialog.cpp:86
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Proceed even if the remote branch is not an ancestor of the local branch "
+"provided there were no changes in the remote branch since the last fetch."
+msgstr ""
+"Turpināt arī tad, ja attālais atzars nav lokālā atzara priekštecis, ar "
+"nosacījumu, ka kopš pēdējās ienešanas (fetch) attālajā atzarā nav bijis "
+"izmaiņu."
+
+#: pushdialog.cpp:89
+#, kde-format
+msgctxt "@info no remote code repositories"
+msgid "No remotes defined."
+msgstr "Nav definēts neviens attālais repozitorijs."
+
+#: pushdialog.cpp:166
+#, kde-format
+msgctxt "@action:button"
+msgid "Push New Branch"
+msgstr "Nosūtīt jaunu atzaru"
+
+#: tagdialog.cpp:28
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Create Tag"
+msgstr "<application>Git</application> birkas izveide"
+
+#: tagdialog.cpp:40
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Tag"
+msgstr "Izveidot birku"
+
+#: tagdialog.cpp:49
+#, kde-format
+msgctxt "@title:group"
+msgid "Tag Information"
+msgstr "Birkas informācija"
+
+#: tagdialog.cpp:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tag Name:"
+msgstr "Birkas nosaukums:"
+
+#: tagdialog.cpp:61
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tag Message:"
+msgstr "Birkas ziņojums:"
+
+#: tagdialog.cpp:72
+#, kde-format
+msgctxt "@title:group"
+msgid "Attach to"
+msgstr "Piesaistīt"
+
+#: tagdialog.cpp:79
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Branch:"
+msgstr "Atzars:"
+
+#: tagdialog.cpp:125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a tag name first."
+msgstr "Vispirms jāievada birkas nosaukums."
+
+#: tagdialog.cpp:127
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Tag names may not contain any whitespace."
+msgstr "Birku nosaukumos nedrīkst būt atstarpes."
+
+#: tagdialog.cpp:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A tag named '%1' already exists."
+msgstr "Birka ar nosaukumu „%1“ jau pastāv."
