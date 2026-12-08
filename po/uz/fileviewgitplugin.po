@@ -1,0 +1,677 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: fileviewgitplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-02 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: checkoutdialog.cpp:33
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Checkout"
+msgstr "<application>Git</application> Checkout"
+
+#: checkoutdialog.cpp:44
+#, kde-format
+msgctxt "@action:button"
+msgid "Checkout"
+msgstr "Checkout"
+
+#: checkoutdialog.cpp:57
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Branch:"
+msgstr "Tarmoq:"
+
+#: checkoutdialog.cpp:64
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Tag:"
+msgstr "Teg:"
+
+#: checkoutdialog.cpp:70
+#, kde-format
+msgctxt "@option:radio Git Checkout"
+msgid "Commit:"
+msgstr "Kommit:"
+
+#: checkoutdialog.cpp:81 pushdialog.cpp:80
+#, kde-format
+msgctxt "@title:group"
+msgid "Options"
+msgstr "Parametrlar"
+
+#: checkoutdialog.cpp:86
+#, kde-format
+msgctxt "@option:check"
+msgid "Create New Branch: "
+msgstr "Yangi tarmoq yaratiş: "
+
+#: checkoutdialog.cpp:87
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Create a new branch based on a selected branch or tag."
+msgstr "Tanlangan tarmoq yoki teg asosida yangi tarmoq yaratiş."
+
+#: checkoutdialog.cpp:102
+#, kde-format
+msgctxt "@option:check"
+msgid "Force"
+msgstr "Majburiy"
+
+#: checkoutdialog.cpp:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Discard local changes."
+msgstr "Mahalliy özgarişlarni bekor qiliş."
+
+#: checkoutdialog.cpp:135
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "There are no tags in this repository."
+msgstr "Bu omborda teglar yöq."
+
+#: checkoutdialog.cpp:205
+#, kde-format
+msgctxt "@title:group"
+msgid "Branch Base"
+msgstr "Tarmoq bazasi"
+
+#: checkoutdialog.cpp:205
+#, kde-format
+msgctxt "@title:group"
+msgid "Checkout"
+msgstr "Checkout"
+
+#: checkoutdialog.cpp:227
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a valid name for the new branch first."
+msgstr "Avval yangi tarmoq uçun yaroqli nom kiritişingiz kerak."
+
+#: checkoutdialog.cpp:234
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A branch with the name '%1' already exists."
+msgstr "'%1' nomli tarmoq allaqaçon mavjud."
+
+#: checkoutdialog.cpp:241
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Branch names may not contain any whitespace."
+msgstr "Tarmoq nomlarida böş joy bölmasligi kerak."
+
+#: checkoutdialog.cpp:248
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must select a valid branch first."
+msgstr "Avval yaroqli tarmoqni tanlaşingiz kerak."
+
+#: checkoutdialog.cpp:254
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a valid commit Id (Sha signature)."
+msgstr "Yaroqli kommit ID-sini (Sha imzosini) kiritişingiz kerak."
+
+#: checkoutdialog.cpp:287
+#, kde-format
+msgctxt ""
+"@item:intext Prepended to the current branch name to get the default name "
+"for a newly created branch"
+msgid "branch"
+msgstr "tarmoq"
+
+#: clonedialog.cpp:36
+#, kde-format
+msgctxt "a placeholder"
+msgid "a git repository url or path"
+msgstr "git ombori URL manzili yoki yöli"
+
+#: clonedialog.cpp:46
+#, kde-format
+msgctxt "@info:tooltip submodules as in git submodules"
+msgid "Recursively clone submodules"
+msgstr "Qism modullarni (submodules) rekursiv klonlaş"
+
+#: clonedialog.cpp:49
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Url:"
+msgstr "URL:"
+
+#: clonedialog.cpp:50
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Directory:"
+msgstr "Jild:"
+
+#: clonedialog.cpp:52
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Branch:"
+msgstr "Tarmoq:"
+
+#: clonedialog.cpp:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Recursive"
+msgstr "Rekursiv"
+
+#: clonedialog.cpp:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Clone"
+msgstr "Klonlaş"
+
+#: clonedialog.cpp:76
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a clone directory"
+msgstr "Klonlaş jildini tanlang"
+
+#: clonedialog.cpp:93
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Clone"
+msgstr "<application>Git</application> klonlaş"
+
+#: commitdialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Commit"
+msgstr "<application>Git</application> kommit"
+
+#: commitdialog.cpp:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Commit"
+msgstr "Kommit qiliş"
+
+#: commitdialog.cpp:44
+#, kde-format
+msgctxt "@title:group"
+msgid "Commit message"
+msgstr "Kommit xabari"
+
+#: commitdialog.cpp:61
+#, kde-format
+msgctxt "@option:check"
+msgid "Amend last commit"
+msgstr "Oxirgi kommitni töğrilaş (amend)"
+
+#: commitdialog.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "There is nothing to amend."
+msgstr "Töğrilaş (amend) uçun heç narsa yöq."
+
+#: commitdialog.cpp:72
+#, kde-format
+msgctxt "@action:button Add Signed-Off line to the message widget"
+msgid "Sign off"
+msgstr "Sign-off (imzo qöyiş)"
+
+#: commitdialog.cpp:73
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add Signed-off-by line at the end of the commit message."
+msgstr "Kommit xabari oxiriga Signed-off-by qatorini qöşiş."
+
+#: commitdialog.cpp:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a commit message first."
+msgstr "Avval kommit xabarini kiritişingiz kerak."
+
+#: fileviewgitplugin.cpp:53
+#, kde-kuit-format
+msgid "<application>Git</application> Revert"
+msgstr "<application>Git</application> qaytariş (revert)"
+
+#: fileviewgitplugin.cpp:58
+#, kde-kuit-format
+msgid "<application>Git</application> Add"
+msgstr "<application>Git</application> qöşiş"
+
+#: fileviewgitplugin.cpp:63
+#, kde-kuit-format
+msgid "Show Local <application>Git</application> Changes"
+msgstr "Mahalliy <application>Git</application> özgarişlarini körsatiş"
+
+#: fileviewgitplugin.cpp:68
+#, kde-kuit-format
+msgid "<application>Git</application> Restore staged"
+msgstr "<application>Git</application> Staged holatini tiklaş"
+
+#: fileviewgitplugin.cpp:73
+#, kde-kuit-format
+msgid "<application>Git</application> Remove"
+msgstr "<application>Git</application> öçiriş"
+
+#: fileviewgitplugin.cpp:78
+#, kde-kuit-format
+msgid "<application>Git</application> Checkout..."
+msgstr "<application>Git</application> Checkout..."
+
+#: fileviewgitplugin.cpp:83
+#, kde-kuit-format
+msgid "<application>Git</application> Commit..."
+msgstr "<application>Git</application> kommit..."
+
+#: fileviewgitplugin.cpp:88
+#, kde-kuit-format
+msgid "<application>Git</application> Create Tag..."
+msgstr "<application>Git</application> teg yaratiş..."
+
+#: fileviewgitplugin.cpp:92
+#, kde-kuit-format
+msgid "<application>Git</application> Push..."
+msgstr "<application>Git</application> Push..."
+
+#: fileviewgitplugin.cpp:96
+#, kde-kuit-format
+msgid "<application>Git</application> Pull..."
+msgstr "<application>Git</application> Pull..."
+
+#: fileviewgitplugin.cpp:100
+#, kde-kuit-format
+msgid "<application>Git</application> Merge..."
+msgstr "<application>Git</application> birlaştiriş..."
+
+#: fileviewgitplugin.cpp:104
+#, kde-kuit-format
+msgid "<application>Git</application> Clone..."
+msgstr "<application>Git</application> klonlaş..."
+
+#: fileviewgitplugin.cpp:108
+#, kde-kuit-format
+msgid "<application>Git</application> Log..."
+msgstr "<application>Git</application> jurnali..."
+
+#: fileviewgitplugin.cpp:444
+#, kde-kuit-format
+msgid "Adding files to <application>Git</application> repository..."
+msgstr "Fayllar <application>Git</application> omboriga qöşilmoqda..."
+
+#: fileviewgitplugin.cpp:445
+#, kde-kuit-format
+msgid "Adding files to <application>Git</application> repository failed."
+msgstr ""
+"Fayllarni <application>Git</application> omboriga qöşiş muvaffaqiyatsiz "
+"böldi."
+
+#: fileviewgitplugin.cpp:446
+#, kde-kuit-format
+msgid "Added files to <application>Git</application> repository."
+msgstr "Fayllar <application>Git</application> omboriga qöşildi."
+
+#: fileviewgitplugin.cpp:457
+#, kde-kuit-format
+msgid "Removing files from <application>Git</application> repository..."
+msgstr "Fayllar <application>Git</application> omboridan olib taşlanmoqda..."
+
+#: fileviewgitplugin.cpp:458
+#, kde-kuit-format
+msgid "Removing files from <application>Git</application> repository failed."
+msgstr ""
+"Fayllarni <application>Git</application> omboridan olib taşlaş "
+"muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:459
+#, kde-kuit-format
+msgid "Removed files from <application>Git</application> repository."
+msgstr "Fayllar <application>Git</application> omboridan olib taşlandi."
+
+#: fileviewgitplugin.cpp:466
+#, kde-kuit-format
+msgid "Reverting files from <application>Git</application> repository..."
+msgstr ""
+"<application>Git</application> omboridagi fayllar asl holiga qaytarilmoqda..."
+
+#: fileviewgitplugin.cpp:467
+#, kde-kuit-format
+msgid "Reverting files from <application>Git</application> repository failed."
+msgstr ""
+"<application>Git</application> omboridagi fayllarni asl holiga qaytariş "
+"muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:468
+#, kde-kuit-format
+msgid "Reverted files from <application>Git</application> repository."
+msgstr ""
+"<application>Git</application> omboridagi fayllar asl holiga qaytarildi."
+
+#: fileviewgitplugin.cpp:507
+#, kde-kuit-format
+msgid "<application>Git</application> Log failed."
+msgstr "<application>Git</application> jurnali muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:528
+#, kde-kuit-format
+msgid "<application>Git</application> Log"
+msgstr "<application>Git</application> jurnali"
+
+#: fileviewgitplugin.cpp:543
+#, kde-format
+msgctxt "Git commit hash"
+msgid "Commit"
+msgstr "Kommit"
+
+#: fileviewgitplugin.cpp:544
+#, kde-format
+msgctxt "Git commit date"
+msgid "Date"
+msgstr "Sana"
+
+#: fileviewgitplugin.cpp:545
+#, kde-format
+msgctxt "Git commit message"
+msgid "Message"
+msgstr "Xabar"
+
+#: fileviewgitplugin.cpp:546
+#, kde-format
+msgctxt "Git commit author"
+msgid "Author"
+msgstr "Muallif"
+
+#: fileviewgitplugin.cpp:567
+#, kde-kuit-format
+msgid ""
+"Restoring staged files from <application>Git</application> repository..."
+msgstr "<application>Git</application> omboridan staged fayllar tiklanmoqda..."
+
+#: fileviewgitplugin.cpp:568
+#, kde-kuit-format
+msgid ""
+"Restoring staged files from <application>Git</application> repository failed."
+msgstr ""
+"<application>Git</application> omboridan staged fayllarni tiklaş "
+"muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:569
+#, kde-kuit-format
+msgid "Restoring staged files from <application>Git</application> repository."
+msgstr "<application>Git</application> omboridan staged fayllar tiklandi."
+
+#: fileviewgitplugin.cpp:597
+#, kde-kuit-format
+msgid "<application>Git</application> error starting: %1"
+msgstr "<application>Git</application> işga tuşişida xatolik: %1"
+
+#: fileviewgitplugin.cpp:601
+#, kde-kuit-format
+msgid "<application>Git</application> clone failed: %1"
+msgstr "<application>Git</application> klonlaş muvaffaqiyatsiz böldi: %1"
+
+#: fileviewgitplugin.cpp:603
+#, kde-kuit-format
+msgid "<application>Git</application> clone complete."
+msgstr "<application>Git</application> klonlaş yakunlandi."
+
+#: fileviewgitplugin.cpp:611
+#, kde-kuit-format
+msgid "<application>Git</application> cloning repository..."
+msgstr "<application>Git</application> ombori klonlanmoqda..."
+
+#: fileviewgitplugin.cpp:645
+#, kde-kuit-format
+msgid "Switched to branch '%1'"
+msgstr "'%1' tarmoğiga ötildi"
+
+#: fileviewgitplugin.cpp:652
+#, kde-kuit-format
+msgid "HEAD is now at %1"
+msgstr "HEAD hozirda %1 da"
+
+#: fileviewgitplugin.cpp:657
+#, kde-kuit-format
+msgid "Switched to a new branch '%1'"
+msgstr "Yangi '%1' tarmoğiga ötildi"
+
+#: fileviewgitplugin.cpp:669
+#, kde-kuit-format
+msgid ""
+"<application>Git</application> Checkout failed. Maybe your working directory "
+"is dirty."
+msgstr ""
+"<application>Git</application> Checkout muvaffaqiyatsiz böldi. Balki işçi "
+"katalogingizda saqlanmagan özgarişlar bordir."
+
+#: fileviewgitplugin.cpp:737
+#, kde-kuit-format
+msgid "Successfully created tag '%1'"
+msgstr "'%1' tegi muvaffaqiyatli yaratildi"
+
+#: fileviewgitplugin.cpp:742
+#, kde-kuit-format
+msgid ""
+"<application>Git</application> tag creation failed. A tag with the name '%1' "
+"already exists."
+msgstr ""
+"<application>Git</application> tegini yaratiş muvaffaqiyatsiz böldi. '%1' "
+"nomli teg allaqaçon mavjud."
+
+#: fileviewgitplugin.cpp:745
+#, kde-kuit-format
+msgid "<application>Git</application> tag creation failed."
+msgstr "<application>Git</application> teg yaratiş muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:755
+#, kde-kuit-format
+msgid "Pushing branch %1 to %2:%3 failed."
+msgstr "%1 tarmoğini %2:%3 ga yuboriş (push) muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:756
+#, kde-kuit-format
+msgid "Pushed branch %1 to %2:%3."
+msgstr "%1 tarmoği %2:%3 ga yuborildi (push)."
+
+#: fileviewgitplugin.cpp:757
+#, kde-kuit-format
+msgid "Pushing branch %1 to %2:%3..."
+msgstr "%1 tarmoği %2:%3 ga yuborilmoqda (push)..."
+
+#: fileviewgitplugin.cpp:778
+#, kde-kuit-format
+msgid "Pulling branch %1 from %2 failed."
+msgstr "%1 tarmoğini %2 dan tortib oliş (pull) muvaffaqiyatsiz böldi."
+
+#: fileviewgitplugin.cpp:779
+#, kde-kuit-format
+msgid "Pulled branch %1 from %2 successfully."
+msgstr "%1 tarmoği %2 dan muvaffaqiyatli tortib olindi (pull)."
+
+#: fileviewgitplugin.cpp:780
+#, kde-kuit-format
+msgid "Pulling branch %1 from %2..."
+msgstr "%1 tarmoği %2 dan tortib olinmoqda (pull)..."
+
+#: fileviewgitplugin.cpp:832 fileviewgitplugin.cpp:844
+#, kde-kuit-format
+msgid "Branch is already up-to-date."
+msgstr "Tarmoq allaqaçon eng sönggi holatda."
+
+#: fileviewgitplugin.cpp:848
+#, kde-kuit-format
+msgid "Merge conflicts occurred. Fix them and commit the result."
+msgstr ""
+"Birlaştiriş ziddiyatlari (merge conflicts) yuz berdi. Ularni bartaraf eting "
+"va natijani kommit qiling."
+
+#. i18n: ectx: label, entry (commitDialogHeight), group (CommitDialogSettings)
+#: fileviewgitpluginsettings.kcfg:7
+#, kde-format
+msgid "Dialog height"
+msgstr "Muloqot oynasi balandligi"
+
+#. i18n: ectx: label, entry (commitDialogWidth), group (CommitDialogSettings)
+#: fileviewgitpluginsettings.kcfg:12
+#, kde-format
+msgid "Dialog width"
+msgstr "Muloqot oynasi kengligi"
+
+#: pulldialog.cpp:24
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Pull"
+msgstr "<application>Git</application> tortib oliş (pull)"
+
+#: pulldialog.cpp:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Pull"
+msgstr "Tortib oliş (pull)"
+
+#: pulldialog.cpp:44
+#, kde-format
+msgctxt "@title:group The source to pull from"
+msgid "Source"
+msgstr "Manba"
+
+#: pulldialog.cpp:50 pushdialog.cpp:51
+#, kde-format
+msgctxt "@label:listbox a git remote"
+msgid "Remote:"
+msgstr "Masofaviy ombor (remote):"
+
+#: pulldialog.cpp:55
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Remote branch:"
+msgstr "Masofaviy tarmoq:"
+
+#: pushdialog.cpp:25
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Push"
+msgstr "<application>Git</application> yuboriş (push)"
+
+#: pushdialog.cpp:37 pushdialog.cpp:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Push"
+msgstr "Push"
+
+#: pushdialog.cpp:47
+#, kde-format
+msgctxt "@title:group The remote host"
+msgid "Destination"
+msgstr "Manzil"
+
+#: pushdialog.cpp:61
+#, kde-format
+msgctxt "@title:group"
+msgid "Branches"
+msgstr "Tarmoqlar"
+
+#: pushdialog.cpp:65
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Local Branch:"
+msgstr "Mahalliy tarmoq:"
+
+#: pushdialog.cpp:72
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Remote Branch:"
+msgstr "Masofaviy tarmoq:"
+
+#: pushdialog.cpp:83
+#, kde-format
+msgctxt "@option:check"
+msgid "Force with lease"
+msgstr "Ehtiyotkor majburlaş (force with lease)"
+
+#: pushdialog.cpp:86
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Proceed even if the remote branch is not an ancestor of the local branch "
+"provided there were no changes in the remote branch since the last fetch."
+msgstr ""
+"Oxirgi olingan (fetch) vaqtdan beri masofaviy tarmoqda heç qanday özgariş "
+"bölmasa, masofaviy tarmoq mahalliy tarmoqning ajdodi bölmasa ham davom etiş."
+
+#: pushdialog.cpp:89
+#, kde-format
+msgctxt "@info no remote code repositories"
+msgid "No remotes defined."
+msgstr "Masofaviy omborlar (remotes) belgilanmagan."
+
+#: pushdialog.cpp:166
+#, kde-format
+msgctxt "@action:button"
+msgid "Push New Branch"
+msgstr "Yangi tarmoqni yuboriş (push)"
+
+#: tagdialog.cpp:28
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "<application>Git</application> Create Tag"
+msgstr "<application>Git</application> teg yaratiş"
+
+#: tagdialog.cpp:40
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Tag"
+msgstr "Teg yaratiş"
+
+#: tagdialog.cpp:49
+#, kde-format
+msgctxt "@title:group"
+msgid "Tag Information"
+msgstr "Teg maʼlumoti"
+
+#: tagdialog.cpp:53
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tag Name:"
+msgstr "Teg nomi:"
+
+#: tagdialog.cpp:61
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tag Message:"
+msgstr "Teg xabari:"
+
+#: tagdialog.cpp:72
+#, kde-format
+msgctxt "@title:group"
+msgid "Attach to"
+msgstr "Biriktiriş"
+
+#: tagdialog.cpp:79
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Branch:"
+msgstr "Tarmoq:"
+
+#: tagdialog.cpp:125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You must enter a tag name first."
+msgstr "Avval teg nomini kiritişingiz kerak."
+
+#: tagdialog.cpp:127
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Tag names may not contain any whitespace."
+msgstr "Teg nomlarida böş joy bölmasligi kerak."
+
+#: tagdialog.cpp:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A tag named '%1' already exists."
+msgstr "'%1' nomli teg allaqaçon mavjud."
