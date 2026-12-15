@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: dolphin-plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-11-30 12:11+0200\n"
+"PO-Revision-Date: 2026-12-13 10:34+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -127,7 +127,7 @@ msgstr "Opcijas"
 #, kde-kuit-format
 msgctxt "@label:checkbox"
 msgid "Run even when the destination is unrelated (force)"
-msgstr "Izpildīt arī tad, ja mērķis nav saistīts (piespiedu kārtā)"
+msgstr "Izpildīt arī tad, ja galamērķis nav saistīts (piespiedu kārtā)"
 
 #: bundledialog.cpp:72 pulldialog.cpp:34 pushdialog.cpp:34
 #, kde-kuit-format
@@ -162,7 +162,7 @@ msgstr "Avots"
 #, kde-kuit-format
 msgctxt "@lobel"
 msgid "Destination"
-msgstr "Mērķis"
+msgstr "Galamērķis"
 
 #: clonedialog.cpp:43 clonedialog.cpp:44
 #, kde-kuit-format

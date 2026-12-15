@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: dolphin-plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-02 00:57+0000\n"
-"PO-Revision-Date: 2026-11-30 12:13+0200\n"
+"PO-Revision-Date: 2026-12-13 10:34+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -565,7 +565,7 @@ msgstr "Nosūtīt"
 #, kde-format
 msgctxt "@title:group The remote host"
 msgid "Destination"
-msgstr "Mērķis"
+msgstr "Galamērķis"
 
 #: pushdialog.cpp:61
 #, kde-format
