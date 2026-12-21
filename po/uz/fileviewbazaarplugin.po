@@ -1,0 +1,209 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: fileviewbazaarplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: fileviewbazaarplugin.cpp:48
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Update"
+msgstr "Bazaar yangilaş"
+
+#: fileviewbazaarplugin.cpp:53
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Pull"
+msgstr "Bazaar tortib oliş (pull)"
+
+#: fileviewbazaarplugin.cpp:58
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Push"
+msgstr "Bazaar yuboriş (push)"
+
+#: fileviewbazaarplugin.cpp:63
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Show Local Bazaar Changes"
+msgstr "Mahalliy Bazaar özgarişlarini körsatiş"
+
+#: fileviewbazaarplugin.cpp:68
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Commit..."
+msgstr "Bazaar kommit..."
+
+#: fileviewbazaarplugin.cpp:73
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Add..."
+msgstr "Bazaar qöşiş..."
+
+#: fileviewbazaarplugin.cpp:78
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Delete"
+msgstr "Bazaar öçiriş"
+
+#: fileviewbazaarplugin.cpp:83
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Bazaar Log"
+msgstr "Bazaar jurnali"
+
+#: fileviewbazaarplugin.cpp:359
+#, kde-format
+msgctxt "@info:status"
+msgid "Updating Bazaar repository..."
+msgstr "Bazaar ombori yangilanmoqda..."
+
+#: fileviewbazaarplugin.cpp:360
+#, kde-format
+msgctxt "@info:status"
+msgid "Update of Bazaar repository failed."
+msgstr "Bazaar omborini yangilaş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:361
+#, kde-format
+msgctxt "@info:status"
+msgid "Updated Bazaar repository."
+msgstr "Bazaar ombori yangilandi."
+
+#: fileviewbazaarplugin.cpp:370
+#, kde-format
+msgctxt "@info:status"
+msgid "Pulling Bazaar repository..."
+msgstr "Bazaar ombori tortib olinmoqda (pull)..."
+
+#: fileviewbazaarplugin.cpp:371
+#, kde-format
+msgctxt "@info:status"
+msgid "Pull of Bazaar repository failed."
+msgstr "Bazaar omborini tortib oliş (pull) muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:372
+#, kde-format
+msgctxt "@info:status"
+msgid "Pulled Bazaar repository."
+msgstr "Bazaar ombori tortib olindi (pull)."
+
+#: fileviewbazaarplugin.cpp:381
+#, kde-format
+msgctxt "@info:status"
+msgid "Pushing Bazaar repository..."
+msgstr "Bazaar ombori yuborilmoqda (push)..."
+
+#: fileviewbazaarplugin.cpp:382
+#, kde-format
+msgctxt "@info:status"
+msgid "Push of Bazaar repository failed."
+msgstr "Bazaar omborini yuboriş (push) muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:383
+#, kde-format
+msgctxt "@info:status"
+msgid "Pushed Bazaar repository."
+msgstr "Bazaar ombori yuborildi (push)."
+
+#: fileviewbazaarplugin.cpp:390
+#, kde-format
+msgctxt "@info:status"
+msgid "Reviewing Changes..."
+msgstr "Özgarişlar körib çiqilmoqda..."
+
+#: fileviewbazaarplugin.cpp:391
+#, kde-format
+msgctxt "@info:status"
+msgid "Review Changes failed."
+msgstr "Özgarişlarni körib çiqiş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:392
+#, kde-format
+msgctxt "@info:status"
+msgid "Reviewed Changes."
+msgstr "Özgarişlar körib çiqildi."
+
+#: fileviewbazaarplugin.cpp:399
+#, kde-format
+msgctxt "@info:status"
+msgid "Committing Bazaar changes..."
+msgstr "Bazaar özgarişlari kommit qilinmoqda..."
+
+#: fileviewbazaarplugin.cpp:400
+#, kde-format
+msgctxt "@info:status"
+msgid "Commit of Bazaar changes failed."
+msgstr "Bazaar özgarişlarini kommit qiliş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:401
+#, kde-format
+msgctxt "@info:status"
+msgid "Committed Bazaar changes."
+msgstr "Bazaar özgarişlari kommit qilindi."
+
+#: fileviewbazaarplugin.cpp:408
+#, kde-format
+msgctxt "@info:status"
+msgid "Adding files to Bazaar repository..."
+msgstr "Fayllar Bazaar omboriga qöşilmoqda..."
+
+#: fileviewbazaarplugin.cpp:409
+#, kde-format
+msgctxt "@info:status"
+msgid "Adding of files to Bazaar repository failed."
+msgstr "Fayllarni Bazaar omboriga qöşiş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:410
+#, kde-format
+msgctxt "@info:status"
+msgid "Added files to Bazaar repository."
+msgstr "Fayllar Bazaar omboriga qöşildi."
+
+#: fileviewbazaarplugin.cpp:417
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing files from Bazaar repository..."
+msgstr "Fayllar Bazaar omboridan olib taşlanmoqda..."
+
+#: fileviewbazaarplugin.cpp:418
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing of files from Bazaar repository failed."
+msgstr "Fayllarni Bazaar omboridan olib taşlaş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:419
+#, kde-format
+msgctxt "@info:status"
+msgid "Removed files from Bazaar repository."
+msgstr "Fayllar Bazaar omboridan olib taşlandi."
+
+#: fileviewbazaarplugin.cpp:426
+#, kde-format
+msgctxt "@info:status"
+msgid "Running Bazaar Log..."
+msgstr "Bazaar jurnali işga tuşirilmoqda..."
+
+#: fileviewbazaarplugin.cpp:427
+#, kde-format
+msgctxt "@info:status"
+msgid "Running Bazaar Log failed."
+msgstr "Bazaar jurnalini işga tuşiriş muvaffaqiyatsiz tugadi."
+
+#: fileviewbazaarplugin.cpp:428
+#, kde-format
+msgctxt "@info:status"
+msgid "Bazaar Log closed."
+msgstr "Bazaar jurnali yopildi."
