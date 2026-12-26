@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: dolphin-plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-11-30 12:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -69,7 +69,7 @@ msgstr "Žurnāls (SVN)..."
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "SVN Checkout..."
-msgstr "Izrakstīt (SVN)..."
+msgstr "Izgūt (SVN)..."
 
 #: fileviewsvnplugin.cpp:114
 #, kde-format
@@ -149,19 +149,19 @@ msgstr "Datnes pievienotas SVN repozitorijam."
 #, kde-format
 msgctxt "@info:status"
 msgid "Removing files from SVN repository..."
-msgstr "Izņem datnes no SVN repozitorija..."
+msgstr "Noņem datnes no SVN repozitorija..."
 
 #: fileviewsvnplugin.cpp:439
 #, kde-format
 msgctxt "@info:status"
 msgid "Removing of files from SVN repository failed."
-msgstr "Neizdevās izņemt datnes no SVN repozitorija."
+msgstr "Neizdevās noņemt datnes no SVN repozitorija."
 
 #: fileviewsvnplugin.cpp:440
 #, kde-format
 msgctxt "@info:status"
 msgid "Removed files from SVN repository."
-msgstr "Datnes izņemtas no SVN repozitorija."
+msgstr "Datnes noņemtas no SVN repozitorija."
 
 #: fileviewsvnplugin.cpp:460 fileviewsvnplugin.cpp:566
 #, kde-format
@@ -191,7 +191,7 @@ msgstr "Datņu izmaiņas SVN repozitorijā atsauktas."
 #, kde-format
 msgctxt "@info:status"
 msgid "SVN checkout: checkout in process..."
-msgstr "SVN izrakstīšana: notiek izrakstīšana..."
+msgstr "SVN izgūšana: notiek izgūšana..."
 
 #: fileviewsvnplugin.cpp:496
 #, kde-format
@@ -203,19 +203,19 @@ msgstr "SVN palaišanas kļūda: %1"
 #, kde-format
 msgctxt "@info:status"
 msgid "SVN checkout: checkout failed: %1"
-msgstr "SVN izrakstīšana: izrakstīšana neizdevās: %1"
+msgstr "SVN izgūšana: izgūšana neizdevās: %1"
 
 #: fileviewsvnplugin.cpp:502
 #, kde-format
 msgctxt "@info:status"
 msgid "SVN checkout: checkout successful."
-msgstr "SVN izrakstīšana: izrakstīšana izdevās."
+msgstr "SVN izgūšana: izgūšana izdevās."
 
 #: fileviewsvnplugin.cpp:506
 #, kde-format
 msgctxt "@title:window"
 msgid "SVN Checkout"
-msgstr "SVN izrakstīšana"
+msgstr "SVN izgūšana"
 
 #: fileviewsvnplugin.cpp:571
 #, kde-format
@@ -276,13 +276,13 @@ msgstr "Rādīt atjauninājumus"
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose a directory to checkout"
-msgstr "Izvēlieties mapi izrakstīšanai"
+msgstr "Izvēlieties mapi izgūšanai"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SvnCheckoutDialog)
 #: svncheckoutdialog.ui:20
 #, kde-format
 msgid "SVN Checkout"
-msgstr "SVN izrakstīšana"
+msgstr "SVN izgūšana"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: svncheckoutdialog.ui:26
@@ -294,7 +294,7 @@ msgstr "Repozitorija URL:"
 #: svncheckoutdialog.ui:36
 #, kde-format
 msgid "Checkout directory:"
-msgstr "Izrakstīšanas mape:"
+msgstr "Izgūšanas mape:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbOmitExternals)
 #: svncheckoutdialog.ui:46

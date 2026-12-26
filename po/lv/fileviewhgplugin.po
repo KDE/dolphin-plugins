@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: dolphin-plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-12-13 10:34+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -437,7 +437,7 @@ msgstr "Pievienot (<application>Hg</application>)"
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "<application>Hg</application> Remove"
-msgstr "Izņemt (<application>Hg</application>)"
+msgstr "Noņemt (<application>Hg</application>)"
 
 #: fileviewhgplugin.cpp:100
 #, kde-kuit-format
@@ -600,30 +600,30 @@ msgstr "Datnes pievienotas <application>Hg</application> repozitorijam."
 #, kde-kuit-format
 msgctxt "@message:yesorno"
 msgid "Would you like to remove selected files from the repository?"
-msgstr "Vai vēlaties izņemt atlasītās datnes no repozitorija?"
+msgstr "Vai vēlaties noņemt atlasītās datnes no repozitorija?"
 
 #: fileviewhgplugin.cpp:441
 #, kde-format
 msgid "Remove Files"
-msgstr "Izņemt datnes"
+msgstr "Noņemt datnes"
 
 #: fileviewhgplugin.cpp:448
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Removing files from <application>Hg</application> repository..."
-msgstr "Izņem datnes no <application>Hg</application> repozitorija..."
+msgstr "Noņem datnes no <application>Hg</application> repozitorija..."
 
 #: fileviewhgplugin.cpp:449
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Removing files from <application>Hg</application> repository failed."
-msgstr "Neizdevās izņemt datnes no <application>Hg</application> repozitorija."
+msgstr "Neizdevās noņemt datnes no <application>Hg</application> repozitorija."
 
 #: fileviewhgplugin.cpp:450
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Removed files from <application>Hg</application> repository."
-msgstr "Datnes izņemtas no <application>Hg</application> repozitorija."
+msgstr "Datnes noņemtas no <application>Hg</application> repozitorija."
 
 #: fileviewhgplugin.cpp:460
 #, kde-kuit-format
@@ -931,7 +931,7 @@ msgstr "Pievienot ielāpus"
 #, kde-kuit-format
 msgctxt "@label:button"
 msgid "Remove Patches"
-msgstr "Izņemt ielāpus"
+msgstr "Noņemt ielāpus"
 
 #: mergedialog.cpp:25
 #, kde-kuit-format

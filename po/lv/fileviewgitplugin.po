@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: dolphin-plugins\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-02 00:57+0000\n"
-"PO-Revision-Date: 2026-12-13 10:34+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -21,13 +21,13 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "<application>Git</application> Checkout"
-msgstr "<application>Git</application> izrakstīšana"
+msgstr "<application>Git</application> pārslēgšanās"
 
 #: checkoutdialog.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Checkout"
-msgstr "Izrakstīt"
+msgstr "Pārslēgties"
 
 #: checkoutdialog.cpp:57
 #, kde-format
@@ -93,7 +93,7 @@ msgstr "Atzara bāze"
 #, kde-format
 msgctxt "@title:group"
 msgid "Checkout"
-msgstr "Izrakstīšana"
+msgstr "Pārslēgšanās"
 
 #: checkoutdialog.cpp:227
 #, kde-format
@@ -258,12 +258,12 @@ msgstr "Atjaunot sagatavotās (<application>Git</application>)"
 #: fileviewgitplugin.cpp:73
 #, kde-kuit-format
 msgid "<application>Git</application> Remove"
-msgstr "Izņemt (<application>Git</application>)"
+msgstr "Noņemt (<application>Git</application>)"
 
 #: fileviewgitplugin.cpp:78
 #, kde-kuit-format
 msgid "<application>Git</application> Checkout..."
-msgstr "Izrakstīt (<application>Git</application>)..."
+msgstr "Pārslēgties (<application>Git</application>)..."
 
 #: fileviewgitplugin.cpp:83
 #, kde-kuit-format
@@ -319,18 +319,18 @@ msgstr "Datnes pievienotas <application>Git</application> repozitorijam."
 #: fileviewgitplugin.cpp:457
 #, kde-kuit-format
 msgid "Removing files from <application>Git</application> repository..."
-msgstr "Izņem datnes no <application>Git</application> repozitorija..."
+msgstr "Noņem datnes no <application>Git</application> repozitorija..."
 
 #: fileviewgitplugin.cpp:458
 #, kde-kuit-format
 msgid "Removing files from <application>Git</application> repository failed."
 msgstr ""
-"Neizdevās izņemt datnes no <application>Git</application> repozitorija."
+"Neizdevās noņemt datnes no <application>Git</application> repozitorija."
 
 #: fileviewgitplugin.cpp:459
 #, kde-kuit-format
 msgid "Removed files from <application>Git</application> repository."
-msgstr "Datnes izņemtas no <application>Git</application> repozitorija."
+msgstr "Datnes noņemtas no <application>Git</application> repozitorija."
 
 #: fileviewgitplugin.cpp:466
 #, kde-kuit-format
@@ -444,7 +444,7 @@ msgid ""
 "<application>Git</application> Checkout failed. Maybe your working directory "
 "is dirty."
 msgstr ""
-"<application>Git</application> izrakstīšana neizdevās. Iespējams, darba mapē "
+"<application>Git</application> pārslēgšanās neizdevās. Iespējams, darba mapē "
 "ir neiesniegtas izmaiņas."
 
 #: fileviewgitplugin.cpp:737
